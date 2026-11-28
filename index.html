@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A calm corner for mental health awareness and everyday wellbeing.">
+<title>Mindful Space | Student Edition</title><link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
+</head>
+<body>
+<header><a class="brand" href="#home">m. <span>mindfulspace</span></a><button id="menuBtn" aria-expanded="false">Menu ☰</button><nav id="nav"><a href="#learn">Learn</a><a href="#care">Everyday care</a><a href="#tools">Tools</a><a href="#personal-tools">My space</a><a href="#support">Support</a></nav></header>
+<main id="home">
+<section class="hero"><div><p class="eyebrow">A SOFTER PLACE TO LAND</p><h1>Make room for<br><em>how you feel.</em></h1><p class="lede">Life can get loud. This is a calm corner to learn about mental wellbeing, try small everyday practices and remember that you don't have to figure everything out at once.</p><a class="button" href="#care">Find a small step →</a></div><div class="art" role="img" aria-label="Golden sun above gentle green hills"><div class="sun"></div><div class="hill one"></div><div class="hill two"></div><span>one day<br>at a time</span></div></section>
+<section class="section" id="learn"><p class="eyebrow">01 / THE BASICS</p><div class="split"><h2>Wellbeing is<br><em>part of everyday life.</em></h2><div><p class="big">It includes how we think, feel, connect with others and handle everyday ups and downs.</p><p>Everyone has mental health, just as everyone has physical health. It can change over time. Small, steady steps count too.</p></div></div></section>
+<section class="beliefs"><p class="eyebrow">A FEW THINGS WORTH REMEMBERING</p><div class="cards"><article><b>01</b><h3>Feelings are information</h3><p>Give yourself a moment to notice what's going on without judging every feeling.</p></article><article><b>02</b><h3>Rest is part of care</h3><p>A pause between classes, enough rest and time for a favourite hobby can all be part of looking after yourself.</p></article><article><b>03</b><h3>Asking is a strength</h3><p>Talking to someone you trust can make a difficult moment feel less lonely.</p></article></div></section>
+<section class="section" id="care"><p class="eyebrow">02 / SMALL, REALISTIC STEPS</p><h2>Care can look<br><em>like ordinary things.</em></h2><div class="care-list"><article><span>☼</span><div><h3>Pause and breathe</h3><p>Step away from a busy moment and take a few comfortable, unforced breaths.</p></div></article><article><span>✎</span><div><h3>Write without editing</h3><p>After a busy school day, write down a thought or moment you want to remember. It doesn't need to be neat or shared.</p></div></article><article><span>⌁</span><div><h3>Reach out to someone</h3><p>Send a message or talk with a friend, teacher or trusted adult.</p></div></article><article><span>☾</span><div><h3>Make time to recharge</h3><p>Try a steady sleep routine, regular meals and movement you enjoy.</p></div></article></div></section>
+<section class="tools" id="tools"><p class="eyebrow">03 / LITTLE INTERACTIVE TOOLS</p><h2>Take a moment.<br><em>Check in with yourself.</em></h2><div class="tool-grid">
+<article class="tool"><p class="eyebrow">TOOL 01 · BREATHING BREAK</p><h3>A slower minute</h3><p>Follow the circle at a comfortable pace. Stop if you feel uncomfortable.</p><div class="orb" id="orb"><span id="phase">Ready?</span></div><p id="seconds" aria-live="polite">60 seconds</p><button class="button" id="start">Start</button> <button class="button pale" id="reset">Reset</button><p id="breathStatus" aria-live="polite">Choose start whenever you're ready.</p></article>
+<article class="tool"><p class="eyebrow">TOOL 02 · QUICK CHECK-IN</p><h3>What kind of day is it?</h3><p>Choose a word that feels closest right now. Your choice stays on this page only.</p><div class="moods"><button data-mood="Calm">☁ Calm</button><button data-mood="Okay">◡ Okay</button><button data-mood="Tired">☾ Tired</button><button data-mood="Stressed">〰 Stressed</button><button data-mood="Unsure">… Unsure</button></div><p class="result" id="moodResult" aria-live="polite">Your check-in will appear here.</p><button class="button pale" id="clearMood">Clear</button></article></div>
+<article class="resource"><div><p class="eyebrow">TOOL 03 · RESOURCE EXPLORER</p><h3>Find a next step</h3><p>Choose a topic to see general ideas. These are starting points, not a replacement for personal support.</p></div><div><label for="topic">I'm looking for…</label><select id="topic"><option value="stress">Ways to handle stress</option><option value="connection">Ways to connect</option><option value="support">Finding support</option><option value="rest">Rest and routine</option></select><div id="resourceResult" class="result" aria-live="polite"></div></div></article></section>
+
+<section class="personal-tools" id="personal-tools">
+  <p class="eyebrow">04 / YOUR PERSONAL SPACE</p>
+  <h2>Make a little room<br><em>for yourself.</em></h2>
+  <div class="personal-grid">
+    <article class="personal-card">
+      <p class="eyebrow">FEATURE 01 · FOCUS BREAK</p>
+      <h3>A little time to focus</h3>
+      <p>Choose a short focus session. You can pause or reset it whenever you need.</p>
+      <label for="focusLength">Session length</label>
+      <select id="focusLength">
+        <option value="5">5 minutes</option>
+        <option value="10" selected>10 minutes</option>
+        <option value="15">15 minutes</option>
+      </select>
+      <p class="focus-clock" id="focusClock" aria-live="polite">10:00</p>
+      <div class="focus-actions">
+        <button class="button" id="focusStart">Start</button>
+        <button class="button pale" id="focusPause">Pause</button>
+        <button class="button pale" id="focusReset">Reset</button>
+      </div>
+      <p id="focusStatus" aria-live="polite">Settle on one manageable task to begin.</p>
+    </article>
+    <article class="personal-card">
+      <p class="eyebrow">FEATURE 02 · DAILY REFLECTION</p>
+      <h3>A thought for today</h3>
+      <p id="reflectionPrompt">What is one small thing that went better than you expected today?</p>
+      <button class="button pale" id="newPrompt">Another prompt</button>
+      <label for="reflectionNote">Your private note</label>
+      <textarea id="reflectionNote" rows="4" maxlength="500" placeholder="Write a few words for yourself..."></textarea>
+      <p class="note-count" id="noteCount" aria-live="polite">0 / 500 characters</p>
+      <p class="privacy-note">This note stays in this page and is not sent or saved.</p>
+    </article>
+    <article class="personal-card planner-card">
+      <p class="eyebrow">FEATURE 03 · MY RESET PLAN</p>
+      <h3>Choose a few small steps</h3>
+      <p>Select anything that feels useful today. There is no perfect combination.</p>
+      <div class="plan-options">
+        <label><input type="checkbox" value="Take a short screen break"> Take a short screen break</label>
+        <label><input type="checkbox" value="Get some water"> Get some water</label>
+        <label><input type="checkbox" value="Step outside for fresh air"> Step outside for fresh air</label>
+        <label><input type="checkbox" value="Talk to someone I trust"> Talk to someone I trust</label>
+        <label><input type="checkbox" value="Spend time on a hobby"> Spend time on a hobby</label>
+      </div>
+      <button class="button" id="makePlan">Build my small-step plan</button>
+      <div class="result" id="planResult" aria-live="polite">Your selected steps will appear here.</div>
+    </article>
+  </div>
+</section>
+
+<section class="support" id="support"><div><p class="eyebrow">05 / YOU DON'T HAVE TO DO IT ALONE</p><h2>It's okay to<br><em>ask for support.</em></h2><p>If difficult feelings are sticking around or affecting daily life, consider talking with a trusted adult, school counsellor or qualified mental health professional. You deserve to be heard.</p><aside><b>♡ A gentle reminder</b><br>This website is for general awareness and education. It is not diagnosis, therapy or a substitute for professional care. If you feel unsafe or need urgent help, tell a trusted adult immediately and contact local emergency services.</aside></div><div class="large-words">you<br>are<br>not<br>alone.</div></section>
+</main><footer><a class="brand" href="#home">m. <span>mindfulspace</span></a><p>For busy days, fresh starts and small steps forward.</p><a href="#home">Back to top ↑</a><small>Mindful Space · A learning project</small></footer>
+</body></html>
